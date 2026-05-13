@@ -1,3 +1,37 @@
-.body {
-  background-color: green;
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #b0cfcf;
+  color: #130dcb;
+  text-align: center;
 }
+
+h1 {
+  font-size: 36px;  
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  color: #3a3a5c;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #ffffff;
+  background-color: #1a4fad;
+  padding: 10px 20px;
+  border-radius: 2px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+nav {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center; /* add this */
+}
+
